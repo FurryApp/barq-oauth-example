@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-sand-0: hsl(61, 2%, 8.3%);
+  --color-sand-1: hsl(61, 2%, 8.3%);
+  --color-sand-2: hsl(60, 3.7%, 10.6%);
+  --color-sand-3: hsl(58, 3.7%, 13.1%);
+  --color-sand-4: hsl(57, 3.6%, 15.3%);
+  --color-sand-5: hsl(56, 3.7%, 17.4%);
+  --color-sand-6: hsl(55, 3.7%, 19.9%);
+  --color-sand-7: hsl(53, 3.7%, 23.6%);
+  --color-sand-8: hsl(50, 3.8%, 30.6%);
+  --color-sand-9: hsl(50, 4%, 42.7%);
+  --color-sand-10: hsl(52, 3.1%, 48.3%);
+  --color-sand-11: hsl(50, 4%, 61.8%);
+  --color-sand-12: hsl(56, 4%, 92.8%);
+
+  --color-brand-1: hsl(30, 70%, 7.2%);
+  --color-brand-2: hsl(28, 100%, 8.4%);
+  --color-brand-3: hsl(26, 91.1%, 11.6%);
+  --color-brand-4: hsl(25, 88.3%, 14.1%);
+  --color-brand-5: hsl(24, 87.6%, 16.6%);
+  --color-brand-6: hsl(24, 88.6%, 19.8%);
+  --color-brand-7: hsl(24, 92.4%, 24%);
+  --color-brand-8: hsl(25, 100%, 29%);
+  --color-brand-9: hsl(24, 94%, 50%);
+  --color-brand-10: hsl(24, 100%, 58.5%);
+  --color-brand-11: hsl(24, 100%, 62.2%);
+  --color-brand-12: hsl(24, 97%, 93.2%);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-sand-0: hsl(0, 0%, 100%);
+    --color-sand-1: hsl(50, 20%, 99%);
+    --color-sand-2: hsl(60, 7.7%, 97.5%);
+    --color-sand-3: hsl(59, 6.5%, 95.1%);
+    --color-sand-4: hsl(58, 6.1%, 92.9%);
+    --color-sand-5: hsl(57, 6%, 90.7%);
+    --color-sand-6: hsl(56, 5.9%, 88.4%);
+    --color-sand-7: hsl(55, 5.9%, 85.2%);
+    --color-sand-8: hsl(51, 6%, 77.1%);
+    --color-sand-9: hsl(50, 2%, 55.7%);
+    --color-sand-10: hsl(55, 1.7%, 51.9%);
+    --color-sand-11: hsl(50, 2%, 43.1%);
+    --color-sand-12: hsl(50, 6%, 10%);
+
+    --color-brand-1: hsl(24, 70%, 99%);
+    --color-brand-2: hsl(24, 83.3%, 97.6%);
+    --color-brand-3: hsl(24, 100%, 95.3%);
+    --color-brand-4: hsl(25, 100%, 92.2%);
+    --color-brand-5: hsl(25, 100%, 88.2%);
+    --color-brand-6: hsl(25, 100%, 82.8%);
+    --color-brand-7: hsl(24, 100%, 75.3%);
+    --color-brand-8: hsl(24, 94.5%, 64.3%);
+    --color-brand-9: hsl(24, 94%, 50%);
+    --color-brand-10: hsl(24, 100%, 46.5%);
+    --color-brand-11: hsl(24, 100%, 37%);
+    --color-brand-12: hsl(15, 60%, 17%);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Base
+ * ------------------------------------------------------------------------- */
+html,
+body {
+  background-color: var(--color-sand-6);
+  color: var(--color-sand-12);
+  margin: 0;
+}
+
+html {
+  font-family: "Inter", Arial, sans-serif;
+  font-feature-settings:
+    "calt" 1,
+    "frac" 1,
+    "ccmp" 1,
+    "cv05" 1,
+    "cv10" 1,
+    "zero" 1,
+    "case" 1;
+}
+
+@supports (font-variation-settings: normal) {
+  html {
+    font-family: "InterVariable", sans-serif;
+  }
+}
